@@ -6,3 +6,9 @@ class DataIngestionConfig:
     root_dir:Path
     source_url: str
     local_data_file:Path
+
+@dataclass(frozen=True)
+class DataValidationConfig:
+    root_dir: Path
+    status_file: str
+    data_file: Path
