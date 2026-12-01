@@ -12,3 +12,7 @@ class DataValidationConfig:
     root_dir: Path
     status_file: str
     data_file: Path
+@dataclass(frozen=True)
+class DataTransformationConfig:
+    root_dir: Path
+    data_file: Path
